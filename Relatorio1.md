@@ -5,7 +5,7 @@ __Semana:__ 02/09/2019 - 08/09/2019
   - Licença
   - Ultimo release (data e número da versão)
 
-- Pesquisar um termo adequado para composição e acompanhamento musical 
+- :ok: Pesquisar um termo adequado para composição e acompanhamento musical 
 
 ### Atividades realizadas
 - Início da pesquisa e coleta de projetos de composição e acompanhamento musical

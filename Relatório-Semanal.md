@@ -1,4 +1,4 @@
-* [[Relatorio1]
+* [[Relatorio1]]
 
 __Semana:__ 02/09/2019 - 08/09/2019
 ### Atividades planejadas

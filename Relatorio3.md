@@ -4,8 +4,7 @@ __Semana:__ 30/09/2019 - 07/10/2019
 - Continuar avaliação de uso e estudo dos softwares livres listados como __scorewriters__ com objetivo de entender seu funcionamento e avaliar posterior utilização para criação da ferramenta de acompanhamento
 
 ### Decisões tomadas
-- ?
-- ?
+- ...
 
 ### Demais observações
 Não se aplica
